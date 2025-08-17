@@ -1,0 +1,13 @@
+<main>
+    <section>
+        <div class="section-header">
+            <header class="section-title">{{ sectionTitle }}</header>
+            <a (click)="redirectTo(seeMoreUrl)" class="see-more-link"
+                >Vise:</a
+            >
+        </div>
+        <div class="movie-list">
+            <ng-content></ng-content>
+        </div>
+    </section>
+</main>

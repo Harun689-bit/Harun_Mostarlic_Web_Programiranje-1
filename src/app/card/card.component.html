@@ -1,0 +1,10 @@
+<div class="card" loading="lazy" (click)="onMouseUp()">
+    <div class="img-container">
+        <img
+            class="cover"
+            [src]="getFullImageUrl(movie.poster_path)"
+            alt="movie poster"
+            (error)="handleImageError($event)"
+        />
+    </div>
+ 
